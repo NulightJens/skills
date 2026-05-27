@@ -1,0 +1,8 @@
+{
+  "name": "nulight-design-skills",
+  "skills": [
+    "./skills/design/ui-baseline",
+    "./skills/design/anti-patterns",
+    "./skills/design/design-review"
+  ]
+}
